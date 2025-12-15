@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parfums de Luxe - Ultra Optimisé</title>
+    
+    <!-- ✅ OPTIMISATION CRITIQUE : Preload image hero -->
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1541643600914-78b084683601?w=800&h=600&fit=crop&fm=webp&q=75&auto=format" fetchpriority="high" media="(max-width: 768px)">
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1541643600914-78b084683601?w=1200&h=800&fit=crop&fm=webp&q=80&auto=format" fetchpriority="high" media="(min-width: 769px)">
+    
+    <!-- ✅ Preconnect pour images -->
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    
+    <!-- ✅ CRITICAL CSS INLINE (pas de CSS externe bloquant) -->
+    <style>:root{--gold:#B8860B;--dark:#1C1C1C;--cream:#FDFBF7}*{box-sizing:border-box;margin:0;padding:0}body{font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--dark);background:var(--cream);line-height:1.5}.navbar{background:rgba(28,28,28,.95);padding:12px 0;position:fixed;width:100%;z-index:1000;top:0;transition:padding .2s}.navbar.scrolled{padding:8px 0;box-shadow:0 2px 8px rgba(0,0,0,.1)}.container{max-width:1200px;margin:0 auto;padding:0 20px}.navbar-content{display:flex;justify-content:space-between;align-items:center}.navbar-brand{color:var(--gold)!important;font-size:1.4rem;font-weight:400;letter-spacing:1px;text-decoration:none;display:flex;align-items:center}.navbar-toggle{display:none;background:none;border:none;cursor:pointer;padding:8px}@media (max-width:991px){.navbar-toggle{display:block}.navbar-menu{display:none;position:absolute;top:100%;left:0;right:0;background:rgba(28,28,28,.98);padding:20px}.navbar-menu.active{display:block}}.navbar-menu{display:flex;list-style:none;gap:0;margin:0;padding:0}@media (min-width:992px){.navbar-menu{gap:15px}}.nav-link{color:#fff!important;text-decoration:none;font-size:.95rem;padding:8px 15px;display:block;transition:color .2s}@media (max-width:991px){.nav-link{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1)}}.nav-link:hover{color:var(--gold)!important}.hero{background:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)),url(https://images.unsplash.com/photo-1541643600914-78b084683601?w=1200&h=800&fit=crop&fm=webp&q=80&auto=format);background-size:cover;background-position:center;height:75vh;min-height:480px;display:flex;align-items:center;text-align:center;color:#fff;position:relative;margin-top:50px}@media (max-width:768px){.hero{background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)),url(https://images.unsplash.com/photo-1541643600914-78b084683601?w=800&h=600&fit=crop&fm=webp&q=75&auto=format);height:65vh;min-height:420px;margin-top:45px}}.hero-content{width:100%;padding:0 20px}.hero h1{font-size:clamp(1.8rem,5vw,3.5rem);font-weight:300;letter-spacing:clamp(1px,1vw,5px);margin-bottom:15px;animation:fadeIn .8s}.hero p{font-size:clamp(.95rem,2.5vw,1.3rem);letter-spacing:clamp(.5px,.5vw,2px);margin:0;animation:fadeIn .8s .2s both}@keyframes fadeIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}.section{padding:70px 0}@media (max-width:768px){.section{padding:50px 0}}.section-title{font-size:clamp(1.8rem,4vw,2.8rem);color:var(--dark);text-align:center;margin-bottom:50px;position:relative;font-weight:400}.section-title::after{content:'';position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);width:45px;height:2px;background:var(--gold)}.product-section{background:#fff}.row{display:flex;flex-wrap:wrap;margin:0 -15px}.col{flex:1;min-width:280px;padding:0 15px;margin-bottom:30px}@media (max-width:991px){.col{min-width:calc(50% - 30px)}}@media (max-width:576px){.col{min-width:100%}}.product-card{background:#fff;border:none;box-shadow:0 8px 20px rgba(0,0,0,.06);transition:transform .25s,box-shadow .25s;border-radius:8px;overflow:hidden;height:100%;display:flex;flex-direction:column}.product-card:hover{transform:translateY(-8px);box-shadow:0 12px 28px rgba(0,0,0,.1)}.product-image{position:relative;overflow:hidden;height:260px;background:#f5f5f5}@media (max-width:768px){.product-image{height:220px}}.product-image img{width:100%;height:100%;object-fit:cover;transition:transform .3s}.product-card:hover .product-image img{transform:scale(1.06)}.product-overlay{position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(184,134,11,.12);opacity:0;transition:opacity .25s;display:flex;align-items:center;justify-content:center}.product-card:hover .product-overlay{opacity:1}.btn{background:transparent;border:1px solid #fff;color:#fff;padding:8px 20px;font-size:.9rem;border-radius:4px;cursor:pointer;text-decoration:none;display:inline-block;transition:all .2s}.btn:hover{background:#fff;color:var(--gold)}.product-details{padding:22px;text-align:center;flex:1;display:flex;flex-direction:column;justify-content:space-between}@media (max-width:768px){.product-details{padding:18px}}.product-title{font-size:1.5rem;margin-bottom:10px;color:var(--dark);font-weight:400}@media (max-width:768px){.product-title{font-size:1.3rem}}.product-description{color:#666;margin-bottom:12px;font-size:.95rem;line-height:1.5}.product-price{color:var(--gold);font-size:1.3rem;font-weight:700}.about-section{background:linear-gradient(135deg,var(--dark) 0%,#2C2C2C 100%);color:#fff}.about-title{font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:25px;color:var(--gold);text-align:center;font-weight:400}.about-text{font-size:clamp(.95rem,2vw,1.15rem);line-height:1.7;text-align:center;max-width:680px;margin:0 auto 40px}.feature-row{display:flex;flex-wrap:wrap;justify-content:center;gap:30px;margin-top:40px}.feature-col{flex:1;min-width:250px;max-width:300px;text-align:center}@media (max-width:768px){.feature-col{min-width:100%}}.feature-icon{font-size:2.2rem;color:var(--gold);margin-bottom:12px;display:inline-block;width:1em;height:1em}@media (max-width:768px){.feature-icon{font-size:1.8rem}}.feature-col h4{margin-bottom:10px;font-weight:400;font-size:1.1rem}.feature-col p{font-size:.9rem;opacity:.9}.contact-section{background:var(--cream)}.contact-row{display:flex;flex-wrap:wrap;gap:20px;max-width:700px;margin:0 auto}.contact-col{flex:1;min-width:280px}@media (max-width:768px){.contact-col{min-width:100%}}.contact-item{background:#fff;padding:22px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.06);transition:transform .25s,box-shadow .25s;text-align:center}.contact-item:hover{transform:translateY(-4px);box-shadow:0 10px 25px rgba(0,0,0,.1)}.contact-icon{font-size:1.8rem;color:var(--gold);margin-bottom:12px;display:inline-block;width:1em;height:1em}.contact-text{font-size:1.05rem;color:var(--dark);margin-bottom:8px;font-weight:500}.contact-link{color:var(--gold);text-decoration:none;font-size:.95rem;transition:color .2s}.contact-link:hover{color:var(--dark)}.social-icons{margin-top:45px;text-align:center;display:flex;justify-content:center;gap:25px;flex-wrap:wrap}.social-icon{color:var(--dark);font-size:1.7rem;transition:all .2s;text-decoration:none;display:inline-block}.social-icon:hover{color:var(--gold);transform:translateY(-3px)}.footer{background:var(--dark);color:#fff;padding:45px 0 22px;text-align:center}.footer p{margin-bottom:15px;font-size:.95rem}.footer-links{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-bottom:15px}.footer-link{color:#fff;text-decoration:none;transition:color .2s;font-size:.9rem}.footer-link:hover{color:var(--gold)}.icon-svg{display:inline-block;vertical-align:middle;width:1em;height:1em;fill:currentColor}</style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a class="navbar-brand" href="#">
+                    <svg class="icon-svg" style="width:1.1rem;height:1.1rem;margin-right:6px" viewBox="0 0 24 24">
+                        <path d="M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8L12 2Z"/>
+                    </svg>
+                    Parfums de Luxe
+                </a>
+                <button class="navbar-toggle" id="navToggle" aria-label="Menu">
+                    <svg style="color:var(--gold);width:22px;height:22px" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/>
+                    </svg>
+                </button>
+                <ul class="navbar-menu" id="navMenu">
+                    <li><a class="nav-link" href="#products">Collection</a></li>
+                    <li><a class="nav-link" href="#about">À Propos</a></li>
+                    <li><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>L'ART DU PARFUM</h1>
+            <p>Collection d'essences précieuses</p>
+        </div>
+    </section>
+
+    <section id="products" class="section product-section">
+        <div class="container">
+            <h2 class="section-title">NOTRE COLLECTION</h2>
+            <div class="row">
+                <div class="col">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <picture>
+                                <source srcset="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=400&h=300&fit=crop&fm=webp&q=70&auto=format 400w,
+                                                https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600&h=450&fit=crop&fm=webp&q=75&auto=format 600w"
+                                        sizes="(max-width: 576px) 400px, 600px"
+                                        type="image/webp">
+                                <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600&h=450&fit=crop&fm=webp&q=75&auto=format" 
+                                     width="600" 
+                                     height="450"
+                                     loading="lazy"
+                                     alt="Nuit d'Or - Parfum aux notes d'ambre et de bois">
+                            </picture>
+                            <div class="product-overlay">
+                                <a href="#" class="btn">Découvrir</a>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h3 class="product-title">Nuit d'Or</h3>
+                            <p class="product-description">Notes d'ambre et de bois</p>
+                            <div class="product-price">290 €</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="product-card">
+                        <div class="product-image">
+                           <picture>
+                                <source srcset="https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=400&h=300&fit=crop&fm=webp&q=70&auto=format 400w,
+                                                https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=600&h=450&fit=crop&fm=webp&q=75&auto=format 600w"
+                                        sizes="(max-width: 576px) 400px, 600px"
+                                        type="image/webp">
+                                <img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=600&h=450&fit=crop&fm=webp&q=75&auto=format" 
+                                     width="600" 
+                                     height="450"
+                                     loading="lazy"
+                                     alt="Rose Éternelle - Bouquet de rose de Damas">
+                            </picture>
+                            <div class="product-overlay">
+                                <a href="#" class="btn">Découvrir</a>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h3 class="product-title">Iris Royal</h3>
+                            <p class="product-description">Essence d'iris de Florence</p>
+                            <div class="product-price">320 €</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <picture>
+                                <source srcset="https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=400&h=300&fit=crop&fm=webp&q=70&auto=format 400w,
+                                                https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=600&h=450&fit=crop&fm=webp&q=75&auto=format 600w"
+                                        sizes="(max-width: 576px) 400px, 600px"
+                                        type="image/webp">
+                                <img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=600&h=450&fit=crop&fm=webp&q=75&auto=format" 
+                                     width="600" 
+                                     height="450"
+                                     loading="lazy"
+                                     alt="Rose Éternelle - Bouquet de rose de Damas">
+                            </picture>
+                            <div class="product-overlay">
+                                <a href="#" class="btn">Découvrir</a>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h3 class="product-title">Rose Éternelle</h3>
+                            <p class="product-description">Bouquet de rose de Damas</p>
+                            <div class="product-price">280 €</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="about-title">Notre Histoire</h2>
+            <p class="about-text">
+                Depuis des générations, nous créons des parfums d'exception en sélectionnant les meilleures essences.
+                Chaque fragrance est une invitation au voyage.
+            </p>
+            <div class="feature-row">
+                <div class="feature-col">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M13 2v6h3l-4 5.5-4-5.5h3V2h2m0 10.5l4 5.5H5l4-5.5h4z"/>
+                    </svg>
+                    <h4>Ingrédients Rares</h4>
+                    <p>Essences des régions prestigieuses</p>
+                </div>
+                <div class="feature-col">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17,8C17,10.5 15.3,12.7 13,13V22H11V13C8.7,12.7 7,10.5 7,8C7,5.2 9.2,3 12,3C14.8,3 17,5.2 17,8M12,5C10.3,5 9,6.3 9,8C9,9.7 10.3,11 12,11C13.7,11 15,9.7 15,8C15,6.3 13.7,5 12,5Z"/>
+                    </svg>
+                    <h4>Nature & Authenticité</h4>
+                    <p>Composants naturels uniques</p>
+                </div>
+                <div class="feature-col">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8L12 2Z"/>
+                    </svg>
+                    <h4>Excellence</h4>
+                    <p>Savoir-faire reconnu</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">Contactez-nous</h2>
+            <div class="contact-row">
+                <div class="contact-col">
+                    <div class="contact-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20,8L12,13L4,8V6L12,11L20,6M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4Z"/>
+                        </svg>
+                        <div class="contact-text">Email</div>
+                        <a href="mailto:contact@parfumsdeluxe.com" class="contact-link">contact@parfumsdeluxe.com</a>
+                    </div>
+                </div>
+                <div class="contact-col">
+                    <div class="contact-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/>
+                        </svg>
+                        <div class="contact-text">Téléphone</div>
+                        <a href="tel:+22990000000" class="contact-link">+229 90 00 00 00</a>
+                    </div>
+                </div>
+            </div>
+            <div class="social-icons">
+                <a href="#" class="social-icon" aria-label="Instagram">
+                    <svg class="icon-svg" viewBox="0 0 24 24">
+                        <path d="M7.8,2H16.2C19.4,2 22,4.6 22,7.8V16.2A5.8,5.8 0 0,1 16.2,22H7.8C4.6,22 2,19.4 2,16.2V7.8A5.8,5.8 0 0,1 7.8,2M7.6,4A3.6,3.6 0 0,0 4,7.6V16.4C4,18.39 5.61,20 7.6,20H16.4A3.6,3.6 0 0,0 20,16.4V7.6C20,5.61 18.39,4 16.4,4H7.6M17.25,5.5A1.25,1.25 0 0,1 18.5,6.75A1.25,1.25 0 0,1 17.25,8A1.25,1.25 0 0,1 16,6.75A1.25,1.25 0 0,1 17.25,5.5M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9Z"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-icon" aria-label="Facebook">
+                    <svg class="icon-svg" viewBox="0 0 24 24">
+                        <path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5V14.5H6.18V12H8.84V10.03C8.84,7.42 10.42,5.97 12.82,5.97C13.96,5.97 15.16,6.17 15.16,6.17V8.72H13.84C12.54,8.72 12.16,9.5 12.16,10.3V12H15L14.56,14.5H12.16V21.5C16.13,20.17 19,16.42 19,12A10,10 0 0,0 12,2Z"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-icon" aria-label="WhatsApp">
+                    <svg class="icon-svg" viewBox="0 0 24 24">
+                        <path d="M12.04,2C6.58,2 2.13,6.45 2.13,11.91C2.13,13.66 2.59,15.36 3.45,16.86L2.05,22L7.3,20.62C8.75,21.41 10.38,21.83 12.04,21.83C17.5,21.83 21.95,17.38 21.95,11.92C21.95,9.27 20.92,6.78 19.05,4.91C17.18,3.03 14.69,2 12.04,2M12.05,3.67C14.25,3.67 16.31,4.53 17.87,6.09C19.42,7.65 20.28,9.72 20.28,11.92C20.28,16.46 16.58,20.15 12.04,20.15C10.56,20.15 9.11,19.76 7.85,19L7.55,18.83L4.43,19.65L5.26,16.61L5.06,16.29C4.24,15 3.8,13.47 3.8,11.91C3.81,7.37 7.5,3.67 12.05,3.67M8.53,7.33C8.37,7.33 8.1,7.39 7.87,7.64C7.65,7.89 7,8.5 7,9.71C7,10.93 7.89,12.1 8,12.27C8.14,12.44 9.76,14.94 12.25,16C12.84,16.27 13.3,16.42 13.66,16.53C14.25,16.72 14.79,16.69 15.22,16.63C15.7,16.56 16.68,16.03 16.89,15.45C17.1,14.87 17.1,14.38 17.04,14.27C16.97,14.17 16.81,14.11 16.56,14C16.31,13.86 15.09,13.26 14.87,13.18C14.64,13.1 14.5,13.06 14.31,13.3C14.15,13.55 13.67,14.11 13.53,14.27C13.38,14.44 13.24,14.46 13,14.34C12.74,14.21 11.94,13.95 11,13.11C10.26,12.45 9.77,11.64 9.62,11.39C9.5,11.15 9.61,11 9.73,10.89C9.84,10.78 10,10.6 10.1,10.45C10.23,10.31 10.27,10.2 10.35,10.04C10.43,9.87 10.39,9.73 10.33,9.61C10.27,9.5 9.77,8.26 9.56,7.77C9.36,7.29 9.16,7.35 9,7.34C8.86,7.34 8.7,7.33 8.53,7.33Z"/>
+                    </svg>
+                </a>
+                <a href="mailto:contact@parfumsdeluxe.com" class="social-icon" aria-label="Email">
+                    <svg class="icon-svg" viewBox="0 0 24 24">
+                        <path d="M20,8L12,13L4,8V6L12,11L20,6M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4Z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Parfums de Luxe - Signature d'exception</p>
+            <div class="footer-links">
+                <a href="#products" class="footer-link">Collection</a>
+                <a href="#about" class="footer-link">À Propos</a>
+                <a href="#contact" class="footer-link">Contact</a>
+            </div>
+            <p>&copy; 2025 Parfums de Luxe</p>
+        </div>
+    </footer>
+
+    <!-- ✅ JavaScript ultra-minifié et optimisé -->
+    <script>const t=document.getElementById('navToggle'),m=document.getElementById('navMenu');t&&t.addEventListener('click',()=>m.classList.toggle('active'));window.addEventListener('scroll',()=>document.querySelector('.navbar').classList.toggle('scrolled',window.scrollY>20),{passive:!0});document.querySelectorAll('.nav-link').forEach(l=>l.addEventListener('click',()=>m.classList.remove('active')))</script>
+</body>
+</html>
